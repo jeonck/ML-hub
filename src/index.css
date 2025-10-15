@@ -1,0 +1,33 @@
+@import "tailwindcss/preflight.css";
+@import "tailwindcss/theme.css";
+@import "tailwindcss/utilities.css";
+
+@import 'prismjs/themes/prism-tomorrow.css';
+
+body {
+  @apply bg-gray-50 text-gray-800;
+}
+
+.markdown-content a.markdown-link {
+  @apply text-blue-600 underline hover:text-blue-800;
+}
+
+.code-block-container {
+  @apply relative bg-gray-800 rounded-md my-4;
+}
+
+.code-block-container pre {
+  @apply !bg-gray-800 !text-gray-200 p-4 rounded-md overflow-x-auto;
+}
+
+.code-block-container code {
+  @apply font-mono text-sm;
+}
+
+.copy-button {
+  @apply absolute top-2 right-2 bg-gray-700 text-gray-200 px-3 py-1 rounded-md text-xs font-semibold hover:bg-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500;
+}
+
+.markdown-content p {
+  margin-bottom: 1em; /* Add more space between paragraphs */
+}
